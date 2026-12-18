@@ -7,6 +7,7 @@ import persistReducer from "redux-persist/es/persistReducer";
 const persistConfig = {
   key: "root",
   storage,
+  blacklist: ["toolMenuItems"],
 };
 
 const rootReducer = combineReducers({
