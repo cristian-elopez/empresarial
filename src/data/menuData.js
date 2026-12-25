@@ -71,7 +71,7 @@ export const menuItems = [
     name: "Stock",
     path: "/stock",
     actions: [
-      { id: 1, label: "Productos", icon: "products" },
+      { id: 1, label: "Productos", icon: "products", path: "/stock/productos" },
       { id: 2, label: "Categorias", icon: "categories" },
       { id: 3, label: "Marcas", icon: "apps" },
       { id: 4, label: "Ajuste", icon: "settings" },

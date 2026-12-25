@@ -1,9 +1,11 @@
 import { Box, Typography, IconButton } from "@mui/material";
 import { useSelector } from "react-redux";
 import empresarialIcons from "../data/icons";
+import { useNavigate } from "react-router-dom";
 
 export default function QuickActions() {
   const { selectedItem } = useSelector((state) => state.toolMenuItems);
+  const navigate = useNavigate();
 
   return (
     <Box
@@ -22,6 +24,7 @@ export default function QuickActions() {
         return (
           <Box
             key={index}
+            onClick={() => navigate(action.path)}
             sx={{
               minWidth: 80,
               display: "flex",

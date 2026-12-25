@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { Paper } from "@mui/material";
+import { Box, Paper } from "@mui/material";
 import { useLocation } from "react-router-dom";
 import { Outlet } from "react-router-dom";
 import TopBar from "./TopBar";
@@ -22,9 +22,9 @@ export default function Layout() {
       <TopBar />
       <QuickActions />
 
-      <main>
+      <Box>
         <Outlet />
-      </main>
+      </Box>
     </Paper>
   );
 }
